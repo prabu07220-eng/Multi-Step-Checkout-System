@@ -1,10 +1,7 @@
 Name - Prabu T . 
 Domain - frontend development . 
 Intern ID- CITS4941.
-
-
-
-
+project name-Multi-Step-Checkout-System
 
 
 # React + Vite
